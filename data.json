@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-31T22:51:01.560Z",
+ "generatedAt": "2027-01-01T03:20:27.166Z",
  "station": "VANP",
- "metar": "METAR VANP 312230Z 01003KT 1400 R32/2000 R14/2000 BR NSC 18/16 Q1016 NOSIG",
+ "metar": "METAR VANP 010300Z 01002KT 2000 HZ NSC 20/13 Q1019 NOSIG",
  "notams": [],
  "notamError": "Error: NOTAM HTTP 403"
 }
